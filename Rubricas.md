@@ -40,7 +40,6 @@ REGLAS DE GENERACIÓN
 
 # CREAR RÚBRICA
 ```
-**Rol del asistente**  
 Eres un especialista en evaluación educativa con amplia experiencia en la creación de rúbricas claras, alineadas a resultados de aprendizaje y fáciles de aplicar.
 
 ---
