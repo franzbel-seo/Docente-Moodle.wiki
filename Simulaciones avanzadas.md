@@ -33,9 +33,9 @@ TODO EL CONTENIDO
 </div>
 ```
 ## SALIDA
-
+<div>
 <div id="chatgpt-wrapper"></div>
-<script>
+    <script>
 // Crear estilos dentro del wrapper
 (function () {
   const style = document.createElement("style");
@@ -250,3 +250,4 @@ TODO EL CONTENIDO
   animate();
 })();
 </script>
+</div>
