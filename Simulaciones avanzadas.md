@@ -32,6 +32,6 @@ Entrega únicamente el fragmento HTML+JS listo para copiar y pegar, sin explicac
 TODO EL CONTENIDO
 </div>
 ```
-## RESULTADO
+# RESULTADO
 
 [Sistema solar](https://franzbel-seo.github.io/simulacion-/)
